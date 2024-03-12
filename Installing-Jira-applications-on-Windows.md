@@ -6,14 +6,21 @@
 # Installing Jira applications on Windows
 In this guide, we'll run you through installing a Jira application in a production environment, with an external database, using the windows installer.
 This is the most straightforward way to get your production site up and running on a windows server.
+<p> I really like Markdown </p>
 
 ![Server_Windows](https://confluence.atlassian.com/adminjiraserver/files/938846835/938846836/1/1507215978106/Install_Icon_scaled+cropped.png)
-
 ##### Other ways to install Jira:
 * [Evaluation](https://confluence.atlassian.com/adminjiraserver/install-a-jira-data-center-trial-1044784650.html)-Get your free trial up and running in no time
 * [Zip](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-from-zip-file-938846839.html)-Install Jira manually from zip file
 * [Linux](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-linux-938846841.html)-Install Jira on a Linux operating system
+
+> The Windows and Linux installer already includes the bundled JRE.
+>
+> If you decide to install Jira with the tar.gz archive file, you should also install the JRE or the JDK. Learn more about the supported versions:
+>
+> - Bundled Tomcat and Java Versions
 ## Before you begin
+
 Before you install Jira, there's a few questions you need to answer.
 | Are you using a supported operating system?     | [Tell me more](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#) |
 | ----------- | ----------- |
@@ -31,7 +38,11 @@ Before you install Jira, there's a few questions you need to answer.
   * **Destination directory** – this is where Jira will be installed.
   * **Home Directory** -this is where Jira data like logs, search indexes and files will be stored.
   * **TCP Parts** -these are the HTTP connector port and control port Jira will run on. Stick with the default unless you're running another application on the same port. 
-* Jira will start up on your browser once installation is complete
+* Jira will start up on your browser once installation is complete.
+
+## Set up your application
+
+3. ##### Choose the set up method
 
 
 
