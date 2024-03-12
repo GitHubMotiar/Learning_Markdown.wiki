@@ -1,4 +1,7 @@
 # Table of Contents
+1. [Installing Jira application on Windows](#Installing-Jira-application-on-Windows)
+2. [Before you begin](#Before-you-begin)
+3. [Install Jira Application](#Install-Jira-Application)
  
 # Installing Jira applications on Windows
 In this guide, we'll run you through installing a Jira application in a production environment, with an external database, using the windows installer.
