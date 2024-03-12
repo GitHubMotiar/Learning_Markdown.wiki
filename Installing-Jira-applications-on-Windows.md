@@ -10,15 +10,15 @@ This is the most straightforward way to get your production site up and running 
 ![Server_Windows](https://confluence.atlassian.com/adminjiraserver/files/938846835/938846836/1/1507215978106/Install_Icon_scaled+cropped.png)
 
 ##### Other ways to install Jira:
-* Evaluation-Get your free trial up and running in no time
-* Zip-Install Jira manually from zip file
-* Linux-Install Jira on a Linux operating system
+* [Evaluation](https://confluence.atlassian.com/adminjiraserver/install-a-jira-data-center-trial-1044784650.html)-Get your free trial up and running in no time
+* [Zip](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-from-zip-file-938846839.html)-Install Jira manually from zip file
+* [Linux](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-linux-938846841.html)-Install Jira on a Linux operating system
 ## Before you begin
 Before you install Jira, there's a few questions you need to answer.
-| Are you using a supported operating system?     | Tell me more |
+| Are you using a supported operating system?     | [Tell me more](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#) |
 | ----------- | ----------- |
-| Do you want to run Jira as a Windows Service?      | Tell me more       |
-| Is your database set up and ready to use?   | Tell me more        |
+| **Do you want to run Jira as a Windows Service?**      | [**Tell me more**](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#)      |
+| **Is your database set up and ready to use?**   | [**Tell me more**](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#)        |
 ## Install a Jira Application
 1. ##### Download Jira
    Download the installer for your operating system.
