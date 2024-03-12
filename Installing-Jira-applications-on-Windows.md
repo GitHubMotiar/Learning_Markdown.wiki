@@ -21,6 +21,12 @@ Download the installer for your operating system.
 * Jira Software at https://www.atlassian.com/software/jira/download
 * Jira Service Management at https://www.atlassian.com/software/jira/service-desk/download
 2. ##### Run the Installer
+* Run the Installer. We recommend using a Windows administrator account.
+* Follow the prompts to install Jira. You'll be asked for the following info:
+  * **Destination directory** – this is where Jira will be installed.
+  * **Home Directory** -this is where Jira data like logs, search indexes and files will be stored.
+  * **TCP Parts** -these are the HTTP connector port and control port Jira will run on. Stick with the default unless you're running another application on the same port. 
+* Jira will start up on your browser once installation is complete
 
 
 
