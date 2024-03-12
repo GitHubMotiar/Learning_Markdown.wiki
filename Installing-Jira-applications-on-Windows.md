@@ -16,10 +16,10 @@ Before you install Jira, there's a few questions you need to answer.
 | Is your database set up and ready to use?   | Tell me more        |
 ## Install a Jira Application
 1. ##### Download Jira
-Download the installer for your operating system.
-* Jira Core at https://www.atlassian.com/software/jira/core/download
-* Jira Software at https://www.atlassian.com/software/jira/download
-* Jira Service Management at https://www.atlassian.com/software/jira/service-desk/download
+   Download the installer for your operating system.
+  * Jira Core at https://www.atlassian.com/software/jira/core/download
+  * Jira Software at https://www.atlassian.com/software/jira/download
+  * Jira Service Management at https://www.atlassian.com/software/jira/service-desk/download
 2. ##### Run the Installer
 * Run the Installer. We recommend using a Windows administrator account.
 * Follow the prompts to install Jira. You'll be asked for the following info:
