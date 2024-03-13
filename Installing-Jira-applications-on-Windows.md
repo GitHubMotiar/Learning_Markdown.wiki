@@ -19,6 +19,9 @@ This is the most straightforward way to get your production site up and running 
 > If you decide to install Jira with the tar.gz archive file, you should also install the JRE or the JDK. Learn more about the supported versions:
 >
 > - Bundled Tomcat and Java Versions
+> - [Supported Oracle JRE/JDK and Eclipse Temurin versions](https://confluence.atlassian.com/adminjiraserver/supported-platforms-938846830.html#Supportedplatforms-java)
+> - [How to install Java](https://confluence.atlassian.com/adminjiraserver/installing-java-938846828.html)
+> - [How to change the Java version used in Jira](https://confluence.atlassian.com/jirakb/how-to-change-the-java-version-used-by-jira-765594330.html)
 ## Before you begin
 
 Before you install Jira, there's a few questions you need to answer.
