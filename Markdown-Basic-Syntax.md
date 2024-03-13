@@ -52,4 +52,39 @@ Now see below what was behind the output sentence above. For your understanding 
 
 `This page was created using Markdown in [Git hub pages](https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax)`
 
+## Lists
+
+You can make an unordered list by preceding one or more lines of text with `-`, `*`, or `+`.
+```
+- George Washington
+* John Adams
++ Mahatma Gandhi
+```
+- George Washington
+* John Adams
++ Mahatma Gandhi
+
+## Nested Lists
+
+You can create a nested list by indenting one or more list items below another item.
+
+```
+1. First List item
+   - Second list item
+     - Third list item
+```
+1. First List item
+   - Second list item
+     - Third list item
+
+For more examples, see the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/#example-265).
+
+## Task Lists
+
+To create a task list, preface list item with a hyphen and spec followed by `[]`. To mark a task as complete, use `[x]`.
+
+- [ ] Add delight to the experience when all tasks are complete :tada:
+- [x] #739
+- [ ] https://github.com/octo-org/octo-repo/issues/740
+
 
