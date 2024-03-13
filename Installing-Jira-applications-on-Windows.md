@@ -30,12 +30,12 @@ Before you install Jira, there's a few questions you need to answer.
 | **Do you want to run Jira as a Windows Service?**      | [**Tell me more**](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#)      |
 | **Is your database set up and ready to use?**   | [**Tell me more**](https://confluence.atlassian.com/adminjiraserver/installing-jira-applications-on-windows-938846835.html#)        |
 ## Install a Jira Application
-1. ##### Download Jira
+1. ### Download Jira
    Download the installer for your operating system.
   * Jira Core at https://www.atlassian.com/software/jira/core/download
   * Jira Software at https://www.atlassian.com/software/jira/download
   * Jira Service Management at https://www.atlassian.com/software/jira/service-desk/download
-2. ##### Run the Installer
+2. ### Run the Installer
 * Run the Installer. We recommend using a Windows administrator account.
 * Follow the prompts to install Jira. You'll be asked for the following info:
   * **Destination directory** – this is where Jira will be installed.
@@ -45,8 +45,14 @@ Before you install Jira, there's a few questions you need to answer.
 
 ## Set up your application
 
-3. ##### Choose the set up method
+3. ### Choose the set up method
+   Choose **I'll set up myself**
+4. ### Connect to your database
+   * If you've not already done so, it's time to create your database. See the 'Before you begin' section of this page for details.
+   * Choose **my own database**
+   * Choose your database type then enter the details for your database. 
+5. ### Set Application properties
+   * Give your Jira site a name
+   * Choose whether your site should be private or anyone can sign up. You can change this later.
+   * Enter your base URL - this is the address people will use to access your Jira site
 
-
-
- 
