@@ -46,7 +46,7 @@ You can create an inline link by wrapping link text in brackets `[]` and then wr
 
 See an example link below: 
 
-**"This page was created using Markdown in [Git hub pages](https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax)"**
+This page was created using Markdown in [<a href="https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax" style="text-decoration: none;"> Git Hub Pages</a>].
 
 Now see below what was behind the output sentence above. For your understanding I have put the backend line in backticks. 
 
