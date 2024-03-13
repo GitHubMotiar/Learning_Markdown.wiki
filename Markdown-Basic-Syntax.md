@@ -24,3 +24,17 @@ function test (){
 console.log("notice the blank line before this function"
 }
 ```
+
+## Syntax Highlighting
+
+You can add an optional language identifier to enable syntax highlighting in your fenced code block. Syntax highlighting changes the color and style of the source code to make it easier to read.
+For example, to syntax highlight Ruby code
+
+```ruby
+require `redcarpet`
+markdown=Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+## Supported Color model
+In issues, pull requests, and discussions, you can call out colors within a sentence using backticks. A supported color model within a backticks will display a visualization of the color.
+The background color is `#ffffff` for light mode and `#000000` for light mode
