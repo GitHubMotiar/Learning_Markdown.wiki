@@ -3,7 +3,7 @@ Nearly all Markdown applications support the basic syntax outlined in the origin
 
 ## Quoting Code
 
-You can call out code or command within a sentence with single backticks. The text within the backticks will not be formatted. You can also press the command + E (Mac) or Ctrl + E (Windows/Linux) keyboard to insert a backticks for code block within a line of a Markdown.
+You can call out code or command within a sentence with single backticks. The text within the backticks will not be formatted. You can also press the `command + E` (Mac) or `Ctrl + E` (Windows/Linux) keyboard to insert a backticks for code block within a line of a Markdown.
 
 Use `git status` to list all new or modified files that haven't been yet committed.
 
@@ -46,7 +46,7 @@ You can create an inline link by wrapping link text in brackets `[]` and then wr
 
 See an example link below: 
 
-This page was created using Markdown in [<a href="https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax" style="text-decoration: none;"> Git Hub Pages</a>].
+This page was created using Markdown in [<a href="https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax" style="text-decoration: none;"> **Git Hub Pages**</a>].
 
 Now see below what was behind the output sentence above. For your understanding I have put the backend line in backticks. 
 
