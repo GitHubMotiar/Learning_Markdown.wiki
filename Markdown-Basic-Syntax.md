@@ -23,6 +23,7 @@ You can create fenced code blocks by creating triple backticks ` ``` ` before an
 function test (){
 console.log("notice the blank line before this function"
 }
+
 ```
 
 ## Syntax Highlighting
@@ -43,4 +44,12 @@ The background color is `#ffffff` for light mode and `#000000` for light mode.
 
 You can create an inline link by wrapping link text in brackets `[]` and then wrapping the URL in the parenthesis `()`.You can also use the keyboard shortcut `Command`+ `K` to create a link. When you have text selected, you can paste a URL from your clipboard to automatically create a link from the selection.
 
-This pages were created using Markdown in Git hub
+See an example link below: 
+
+**"This page was created using Markdown in [Git hub pages](https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax)"**
+
+Now see below what was behind the output sentence above. For your understanding I have put the backend line in backticks. 
+
+`This page was created using Markdown in [Git hub pages](https://github.com/GitHubMotiar/Learning_Markdown/wiki/Markdown-Basic-Syntax)`
+
+
