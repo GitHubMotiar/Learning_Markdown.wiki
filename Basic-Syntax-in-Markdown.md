@@ -23,3 +23,29 @@ I love **[GitHub](https://www.github.com )**
 ## Adding Cross reference files 
 
 For more information about Alteration Propagation, see [alteration Propagation](/Learning_Markdown/Markdown_Basic_Syntax.md)
+
+## Formatting text
+
+We can format text in several ways in markdown.
+
+Let's make this text a **bold** one. Or let's make this text an *italic*.
+
+## List item
+Oh! this is one of the most important thing in the whole markdown world I say. 
+There are two types of lists that are usually authored in Markdown and those include Ordered and Unordered list.
+
+### Ordered List
+1. first item 
+2. Second item
+3. Third item
+   1. First item
+   2. Second item
+4. Fourth item
+## Unordered list
+- First item
+- Second item
+- Third item
+    - First item
+    - Second Item
+- Third item
+
