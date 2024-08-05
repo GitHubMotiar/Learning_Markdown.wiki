@@ -22,4 +22,4 @@ I love **[GitHub](https://www.github.com )**
 
 ## Adding Cross reference files 
 
-For more information about Alteration Propagation, see [alteration Propagation](/Learning_Markdown/readme.md)
+For more information about Alteration Propagation, see [alteration Propagation](/Learning_Markdown/Markdown Syntax.md)
