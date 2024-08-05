@@ -48,4 +48,22 @@ There are two types of lists that are usually authored in Markdown and those inc
     - First item
     - Second Item
 - Third item
+## Cross reference links in Markdown 
+
+For more information about alteration propagation, see [alteration propagation](/Learning_Markdown/home.md)
+
+## Images
+Images in markdown are cool thing to try 
+
+![Dice!](/Learning_Markdown/dice1.png)
+
+## Blackquotes
+We can use blackquotes several times in technical documentation
+
+!!! Tip
+    Please turn off the lists to save electricity.
+
+
+
+
 
